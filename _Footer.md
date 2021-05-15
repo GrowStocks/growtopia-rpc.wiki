@@ -1,4 +1,3 @@
-___
 Website: https://growstocks.xyz
 
 Discord: https://discord.io/growstocks
